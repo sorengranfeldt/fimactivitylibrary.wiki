@@ -8,7 +8,7 @@ With the Delete Object activity you can delete an object in the FIM Service. The
 
 ## Usage example
 Below is a screenshot of a Delete Object workflow that deletes the object triggering the workflow.
-![](Delete Object_http://download-codeplex.sec.s-msft.com/Download?ProjectName=fimactivitylibrary&DownloadId=608406)
+![](Delete Object__Delete Object.PNG)
 
 ## Installing the Delete Object Activity
 You can install the Delete Object Activity workflow by running the included PowerShell script 'Install-Workflows.ps1' with the parameter -CreateDeleteObjectActivity on the FIM Service server.
