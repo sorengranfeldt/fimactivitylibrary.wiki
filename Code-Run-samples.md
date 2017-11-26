@@ -1,7 +1,7 @@
 This page has different samples for the [Code Run](Code-Run) activity.
 
 ## Set DisplayName for user
-Sets the DisplayName by concatenating FirstName and LastName handling any empty values in either. You specify {"[//Target/FirstName](__Target_FirstName)"} and {"[//Target/LastName](__Target_LastName)"} as parameters and set Destination to be {"[//Target/DisplayName](__Target_DisplayName)"}.
+Sets the DisplayName by concatenating FirstName and LastName handling any empty values in either. You specify [//Target/FirstName] and [//Target/LastName] as parameters and set Destination to be [//Target/DisplayName].
 
 ```cs
 using System;
@@ -19,10 +19,10 @@ return string.Format("{0} {1}", firstname == null ? "" : firstname.ToString().Tr
 ```
 
 Screenshot of the Code Run workflow that sets Displayname with the code above
-![](Code Run samples_http://download-codeplex.sec.s-msft.com/Download?ProjectName=fimactivitylibrary&DownloadId=608398)
+[[https://github.com/sorengranfeldt/fimactivitylibrary/wiki/images/code-run-displayname.png|Code Run]]
 
 ## Generate an account name from DisplayName
-Very simple sample that generates an account name from the displayname passed. There is no normalization or verification of duplicates but the sample just shows how you could generate an accountname. You specify {"[//Target/DisplayName](__Target_DisplayName)"} as the only parameter and set Destination to be {"[//Target/AccountName](__Target_AccountName)"}.
+Very simple sample that generates an account name from the displayname passed. There is no normalization or verification of duplicates but the sample just shows how you could generate an accountname. You specify [//Target/DisplayName] as the only parameter and set Destination to be [//Target/AccountName].
 
 ```cs
 using System;
@@ -57,7 +57,7 @@ public class FIMDynamicClass
 ```
 
 ## Create a home directory for user
-Very simple example of a workflow that creates a homedirectory for the user hit by the workflow. For this sample, you specify {"[//Target/AccountName](__Target_AccountName)"} as the only parameter and set Destination to be {"[//WorkflowData/CreateResult](__WorkflowData_CreateResult)"} (result is of no use in this sample).
+Very simple example of a workflow that creates a homedirectory for the user hit by the workflow. For this sample, you specify [//Target/AccountName] as the only parameter and set Destination to be [//WorkflowData/CreateResult] (result is of no use in this sample).
 
 ```cs
 using System;
@@ -75,10 +75,10 @@ public class FIMDynamicClass
 }
 ```
 Screenshot of the Code Run workflow that creates a home directory with the code above
-![](Code Run samples_http://download-codeplex.sec.s-msft.com/Download?ProjectName=fimactivitylibrary&DownloadId=606683)
+[[https://github.com/sorengranfeldt/fimactivitylibrary/wiki/images/code-run-homedir.png|Code Run]]
 
 ## Returning a date
-Sample code for returning a date for updating, i..e EmployeeEndDate to current date/time. For this sample, you could set Destination to be {"[//Target/EmployeeEndDate](__Target_EmployeeEndDate)"}. This code expects no parameters.
+Sample code for returning a date for updating, i..e EmployeeEndDate to current date/time. For this sample, you could set Destination to be [//Target/EmployeeEndDate]. This code expects no parameters.
 
 ```cs
 using System; 
@@ -93,7 +93,7 @@ public class FIMDynamicClass
 ```
 
 ## Simple switch/case returning a string
-This code uses a standard switch/case statement to return a employee description based on the input employee type parameter 'employeeType'. For this sample, you could set Destination to be {"[//Target/EmployeeDescription](__Target_EmployeeDescription)"} (EmployeeDescription attribute is a custom). 
+This code uses a standard switch/case statement to return a employee description based on the input employee type parameter 'employeeType'. For this sample, you could set Destination to be [//Target/EmployeeDescription] (EmployeeDescription attribute is a custom). 
 
 ```cs
 using System;
@@ -120,7 +120,6 @@ public class FIMDynamicClass
     }
 }
 ```
-
 ## Normalizing strings
 This piece of code removes special-characters and accents from the Latin alphabet. This is especially useful when you need to normalize names. The character list can be altered as you wish, and be aware that the example also removes numbers from the string. You can add other alphabets if needed. 
 
