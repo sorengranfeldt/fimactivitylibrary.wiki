@@ -12,7 +12,7 @@ Below is a screenshot of a Delete Object workflow that deletes the object trigge
 ![](Delete Object__Delete Object.PNG)
 [[https://github.com/sorengranfeldt/fimactivitylibrary/![deleteobject](Object__Delete Object.PNG)|alt=deleteobject]]
 
-![alttext](Object__Delete Object.PNG)
+!(Delete Object__Delete Object.PNG)
 
 
 ## Installing the Delete Object Activity
