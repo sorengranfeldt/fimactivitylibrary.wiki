@@ -5,7 +5,7 @@ With the Delete Object activity you can delete an object in the FIM Service. The
 | Parameter | Description |
 | -- | --- |
 | Title | Enter a title of your choice for the current workflow |
-| ObjectID | This value must be the ObjectID (GUID) of the object to delete. You can specify {" [//Target/ObjectID](__Target_ObjectID)"} to delete the object triggering the workflow or you could do a lookup using the [Lookup Value](Lookup-Value) activity and populate, i.e. a parameter called 'DeleteObjectID' and then specify {"[//WorkflowData/DeleteObjectID](__WorkflowData_DeleteObjectID)"} as the ObjectID to delete |
+| ObjectID | This value must be the ObjectID (GUID) of the object to delete. You can specify [//Target/ObjectID] to delete the object triggering the workflow or you could do a lookup using the [Lookup Value](Lookup-Value) activity and populate, i.e. a parameter called 'DeleteObjectID' and then specify [//WorkflowData/DeleteObjectID] as the ObjectID to delete |
 
 ## Usage example
 Below is a screenshot of a Delete Object workflow that deletes the object triggering the workflow.
