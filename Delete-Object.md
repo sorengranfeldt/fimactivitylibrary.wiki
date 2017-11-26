@@ -10,7 +10,10 @@ With the Delete Object activity you can delete an object in the FIM Service. The
 ## Usage example
 Below is a screenshot of a Delete Object workflow that deletes the object triggering the workflow.
 
-![](images/delete-obj.png)
+![](images/delete-object.png)
+
+[[https://github.com/sorengranfeldt/fimactivitylibrary/wiki/blob/master/images/delete-object.pngalt=octocat]]
+
 
 
 ## Installing the Delete Object Activity
