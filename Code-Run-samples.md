@@ -1,4 +1,3 @@
-# Code Run samples
 This page has different samples for the [Code Run](Code-Run) activity.
 
 ## Set DisplayName for user
