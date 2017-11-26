@@ -6,7 +6,8 @@ The function FIMDynamicFunction can return any type that you like, but mostly yo
 
 ## Activity Parameters
 
-|| Parameter || Description ||
+| Parameter | Description |
+| --- | --- |
 | Title | This is the title of the current instance of the workflow. It is up to you to name this. |
 | References | Here you write the filenames of additional .NET libraries that your code needs. The file names can be typically found in C:\Windows\Microsoft.NET\Framework64\v2.0.50727 |
 | Parameters | Specify any parameters that you want to pass to the FIMDynamicFunction metho﻿d. The parameters are passed to the FIMDynamicFunction method in the order shown. Therefore, you should make sure that the function FIMDynamicFunction accepts the correct number of parameters and possible types﻿﻿﻿﻿. You can use XPath expression to resolve needed parameters, i.e. {"[//Target/Manager/DisplayName](__Target_Manager_DisplayName)"} or similar. |
