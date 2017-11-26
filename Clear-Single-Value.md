@@ -1,4 +1,5 @@
 _Requires: build 1.6.0.1612 and later_
+
 This activitity clears a single-valued attribute for a target object.
 
 ## Activity Parameters
