@@ -17,11 +17,11 @@ The function FIMDynamicFunction can return any type that you like, but mostly yo
 ## Usage example
 Below is a screenshot of an Code Run activity that does a rather simple regular expressions replacement of all numbers in the target's accountname with 'X'. And it updates the AccountName attribute of the target again with the new value. This may not be a really good practical real life example but it just shows how you could use this activity for very complex tasks that maybe could not be done with the built-in Function Evaluator.
 
-![](Code Run_http://download-codeplex.sec.s-msft.com/Download?ProjectName=fimactivitylibrary&DownloadId=604583)
+[[https://github.com/sorengranfeldt/fimactivitylibrary/wiki/images/code-run-csharp.png|Code Run]]
 
 The code from the sample above is shown below for completeness (please notice the class is called FIMDynamicClass and the method is called FIMDynamicFunction)
 
-{code:c#}
+```cs
 using System;
 using System.Text.RegularExpressions;
 
@@ -32,15 +32,15 @@ public class FIMDynamicClass
         return Regex.Replace((string)accountname, pattern, replacement, RegexOptions.IgnoreCase);
     }
 }
-{code:c#}
+```
 
 You can see [this page](Code-Run-samples) for more code samples.
 
 ## Installing the Code Run Activity
 You can install the Code Run Activity workflow by running the included PowerShell script 'Install-Workflows.ps1' with the parameter -CreateCodeActivity on the FIM Service server.
 
-{code:powershell}
+```powershell
 .\Install-Workflows.ps1 -CreateCodeRunActivity
-{code:powershell}
+```
 
 You need to make sure that the user execute the installation command above, has the appropriate permissions in the FIM Service to be able create an Activity Information Configuration object and be able to put a new DLL in the Global Assembly Cache (GAC).
