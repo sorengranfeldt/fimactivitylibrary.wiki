@@ -6,6 +6,7 @@ You can reference any number of .NET libraries in your code and the only require
 The function FIMDynamicFunction can return any type that you like, but mostly you would want to return either an object or a string for use for updating.
 
 ## Activity Parameters
+
 || Parameter || Description ||
 | Title | This is the title of the current instance of the workflow. It is up to you to name this. |
 | References | Here you write the filenames of additional .NET libraries that your code needs. The file names can be typically found in C:\Windows\Microsoft.NET\Framework64\v2.0.50727 |
